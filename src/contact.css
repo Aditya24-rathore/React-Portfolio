@@ -1,0 +1,71 @@
+#contact {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap; /* responsive ke liye */
+}
+
+.leftcontact {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.leftcontact img {
+  width: 40%;
+ 
+  filter: drop-shadow(2px 2px brown);
+}
+
+.rightcontact {
+  width: 50%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+form {
+  width: 80%;
+  padding: 30px;
+  background-color: rgb(29, 30, 31);
+  border-radius: 15px;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+form input,
+#textarea {
+  width: 100%;
+  border: 2px solid brown;
+  border-radius: 12px;
+  padding: 12px 15px;
+  background-color: aliceblue;
+  font-size: 16px;
+}
+
+#textarea {
+  min-height: 150px;
+  resize: none;
+}
+
+#btn {
+  width: 120px;
+  height: 40px;
+  background-color: brown;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background-color: brown;
+}
